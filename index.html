@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> ALE, ALE 💌</title>
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap)" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #ffe6eb, #f9c2d1, #f39db4);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: #333;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 40px 30px;
+      border-radius: 24px;
+      box-shadow: 0 15px 35px rgba(220, 60, 100, 0.15);
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #ffe3eb;
+      color: #e6396e;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      color: #2b2b2b;
+      line-height: 1.3;
+    }
+
+    p.intro {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 24px;
+    }
+
+    .features {
+      background: #faf6f8;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    .feature-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-item span {
+      font-size: 1.2rem;
+    }
+
+    .buttons-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      margin-top: 20px;
+      min-height: 55px;
+      position: relative;
+    }
+
+    .btn {
+      font-family: inherit;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-yes {
+      background: #e6396e;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(230, 57, 110, 0.35);
+    }
+
+    .btn-yes:hover {
+      transform: scale(1.05);
+      background: #d62a5f;
+    }
+
+    .btn-no {
+      background: #edf0f5;
+      color: #7d8597;
+      position: relative;
+      transition: top 0.2s ease, left 0.2s ease;
+    }
+
+    /* Vista final de éxito */
+    .success-view {
+      display: none;
+    }
+
+    .success-view h2 {
+      color: #e6396e;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .success-view p {
+      color: #555;
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+
+    .hearts {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div id="initial-view">
+      <span class="tag"> ODIO QUE SEA TAN IRRESISITIBLE ✨</span>
+      <h1>Hola [ALE, ALE], ME PUEDO IMAGINAR LA CARA QUE PONDRA AL LEER ESTO </h1>
+      <p class="intro">Llevaba un tiempo queriendo hacer esto de una forma distinta...</p>
+
+      <div class="features">
+        <div class="feature-item">
+          <span>☕</span>
+          <div> seguro ya se pregunta con que saldra ahora esta loca cabezona como me dice</div>
+        </div>
+        <div class="feature-item">
+          <span>💬</span>
+          <div> siendo honesta, esto es nuevo para mi, pero queria hacer algo diferente por usted</div>
+        </div>
+        <div class="feature-item">
+          <span>✨</span>
+          <div> Estuve piense. y piense, como puedo sorprender a alguien que tiene todo...</div>
+        </div>
+      </div>
+
+      <p style="font-weight: 600; font-size: 1.1rem;"> FACIL NO ES, PERO QUE BONITO ES SABER QUE FORMA PARTE DE MIS DIAS
+         O ACASO PIENSA LO CONTRARIO?</p>
+
+      <div class="buttons-container">
+        <button class="btn btn-yes" id="yesBtn">¡Claro que sí! 💖</button>
+        <button class="btn btn-no" id="noBtn">No</button>
+      </div>
+    </div>
+
+    <div class="success-view" id="success-view">
+      <div class="hearts">🎉💖✨</div>
+      <h2>¡Sabía que dirías que sí!</h2>
+      <p> JAJA ME IMAGINO LA SONRISA QUE HA DE TENER Y ME GUSTA UN POCO MAS CUANDO HACE ESE SIMPLE GESTO, TAN NATURAL Y VARONIL QUE LO HACE MAS ATRACTIVO TODAVIA
+        SABE, YO LO VEO AUNQUE CREA QUE NO, Y QUE HERMOSO COINCIDIR EN ESTA VIDA CON PERSONAS ASI, ERES UNA PERSONA MARAVILLOSA NUNCA PIESNE LO CONTRARIO Y AUNQUE
+        NO LO DIGO  PIR MAS NATURAL QUE LO SEA TAMBIEN LE QUIERO.</p>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+    const yesBtn = document.getElementById('yesBtn');
+    const initialView = document.getElementById('initial-view');
+    const successView = document.getElementById('success-view');
+
+    // Efecto divertido: el botón "No" esquiva el cursor o dedo
+    function moveNoButton() {
+      const x = (Math.random() - 0.5) * 180;
+      const y = (Math.random() - 0.5) * 120;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+
+    noBtn.addEventListener('mouseover', moveNoButton);
+    noBtn.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      moveNoButton();
+    });
+
+    // Acción al presionar "Sí"
+    yesBtn.addEventListener('click', () => {
+      initialView.style.display = 'none';
+      successView.style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>
